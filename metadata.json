@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance App",
+  "description": "A comprehensive attendance management system for teachers and students with face capture capabilities.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
